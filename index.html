@@ -1,0 +1,436 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover" />
+    <meta name="theme-color" content="#05060A" />
+    <meta name="description" content="Skywatcher India — premium astronomy instruments. Reach our optics specialists, dealers and astrophotography support team." />
+    <title>Contact · Skywatcher India</title>
+
+    <!-- Preconnect for performance -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin />
+
+    <!-- Trending Google Fonts: Instrument Serif (editorial display) + Geist (UI) + JetBrains Mono (technical accents) -->
+    <link
+      href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Geist:wght@100..900&family=JetBrains+Mono:wght@400;500;700&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- Lucide icons (modern, used by 21st.dev/shadcn ecosystem) -->
+    <script src="https://cdn.jsdelivr.net/npm/lucide@0.471.0/dist/umd/lucide.min.js" defer></script>
+
+    <link rel="stylesheet" href="/assets/css/styles.css" />
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='16' cy='16' r='6' fill='%237AA2FF'/%3E%3Ccircle cx='16' cy='16' r='14' fill='none' stroke='%23B794FF' stroke-width='1'/%3E%3C/svg%3E" />
+  </head>
+  <body>
+    <!-- Cosmic background canvas (WebGPU with WebGL2 fallback) -->
+    <canvas id="cosmos" aria-hidden="true"></canvas>
+
+    <!-- Cursor glow -->
+    <div class="cursor-glow" aria-hidden="true"></div>
+
+    <!-- Scroll progress -->
+    <div class="scroll-progress" aria-hidden="true"><span></span></div>
+
+    <!-- ───────── NAV ───────── -->
+    <header class="nav" data-reveal="fade">
+      <a class="brand" href="#top" aria-label="Skywatcher India home">
+        <span class="brand-mark">
+          <svg viewBox="0 0 32 32" width="28" height="28" aria-hidden="true">
+            <defs>
+              <radialGradient id="bg" cx="50%" cy="50%" r="50%">
+                <stop offset="0%" stop-color="#B794FF" />
+                <stop offset="100%" stop-color="#7AA2FF" />
+              </radialGradient>
+            </defs>
+            <circle cx="16" cy="16" r="6" fill="url(#bg)" />
+            <circle cx="16" cy="16" r="13" fill="none" stroke="#EDEFF7" stroke-opacity=".4" stroke-width="1" />
+            <circle cx="29" cy="9" r="1.2" fill="#8BFFB4" />
+          </svg>
+        </span>
+        <span class="brand-name">Skywatcher<span class="brand-dot">·</span><em>India</em></span>
+      </a>
+
+      <nav class="nav-links" aria-label="Primary">
+        <a href="#telescopes" data-magnetic>Telescopes</a>
+        <a href="#capabilities" data-magnetic>Capabilities</a>
+        <a href="#locate" data-magnetic>Locate Us</a>
+        <a href="#contact" data-magnetic>Contact</a>
+      </nav>
+
+      <a class="cta cta-ghost" href="#contact" data-magnetic>
+        Start a conversation
+        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7"/><path d="M7 7h10v10"/></svg>
+      </a>
+    </header>
+
+    <!-- ───────── HERO ───────── -->
+    <main id="top">
+      <section class="hero">
+        <div class="hero-eyebrow" data-reveal="up">
+          <span class="pulse"></span>
+          <span>Open · Mon–Sat · 10:00–19:00 IST</span>
+        </div>
+
+        <h1 class="hero-title" data-reveal="up" data-stagger>
+          <span class="line">Let's get</span>
+          <span class="line">
+            <em>closer</em>
+            <span class="hero-orbit" aria-hidden="true">
+              <span class="orbit-ring"></span>
+              <span class="orbit-dot"></span>
+            </span>
+          </span>
+          <span class="line">to the sky.</span>
+        </h1>
+
+        <p class="hero-sub" data-reveal="up">
+          Talk to the team behind India's most trusted astronomy instruments — from
+          first-light refractors to research-grade observatory mounts. Whether you're
+          choosing your first telescope or scaling an institutional setup, we're a
+          message away.
+        </p>
+
+        <div class="hero-actions" data-reveal="up">
+          <a class="cta cta-primary" href="#contact" data-magnetic>
+            <span>Write to us</span>
+            <span class="cta-arrow">→</span>
+          </a>
+          <a class="cta cta-link" href="tel:+919876543210" data-magnetic>
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+            +91 98765 43210
+          </a>
+        </div>
+
+        <!-- Stat row -->
+        <div class="hero-stats" data-reveal="up">
+          <div><strong>20<sup>+</sup></strong><span>Years guiding stargazers</span></div>
+          <div><strong>12k</strong><span>Telescopes delivered</span></div>
+          <div><strong>340+</strong><span>Schools & institutes</span></div>
+          <div><strong>4.9<sup>★</sup></strong><span>Customer rating</span></div>
+        </div>
+
+        <!-- Hero image with parallax -->
+        <figure class="hero-figure" data-parallax="0.06" data-reveal="zoom">
+          <img src="/assets/img/telescope-hero.jpg" alt="Observatory dome at twilight" loading="eager" decoding="async" />
+          <figcaption>Observatory at twilight — Skywatcher Dual-Pro station</figcaption>
+        </figure>
+
+        <a href="#telescopes" class="hero-scroll" aria-label="Scroll to next section">
+          <span></span>
+        </a>
+      </section>
+
+      <!-- ───────── TELESCOPE SHOWCASE ───────── -->
+      <section class="showcase" id="telescopes">
+        <header class="section-head" data-reveal="up">
+          <span class="kicker">01 — Instruments</span>
+          <h2>Built to be looked through, <em>for a lifetime</em>.</h2>
+          <p>A curated selection of what we ship across India. Every unit is calibrated, collimated, and field-tested before leaving Badlapur.</p>
+        </header>
+
+        <div class="scope-grid">
+          <article class="scope-card" data-reveal="up" data-tilt>
+            <div class="scope-media">
+              <img src="/assets/img/telescope-1.jpg" alt="Refractor telescope on tripod" loading="lazy" decoding="async" />
+            </div>
+            <div class="scope-meta">
+              <span class="tag">Refractor</span>
+              <h3>Esprit ED Triplet</h3>
+              <p>Astrograph-class apochromat. Razor stars, edge-to-edge.</p>
+              <span class="arrow"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"><path d="M5 12h14M13 5l7 7-7 7"/></svg></span>
+            </div>
+          </article>
+
+          <article class="scope-card" data-reveal="up" data-tilt>
+            <div class="scope-media">
+              <img src="/assets/img/telescope-dob.jpg" alt="Large Dobsonian telescope" loading="lazy" decoding="async" />
+            </div>
+            <div class="scope-meta">
+              <span class="tag">Dobsonian</span>
+              <h3>FlexTube GoTo</h3>
+              <p>Deep-sky bucket of light. Computerised pointing, hand-built mirrors.</p>
+              <span class="arrow"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"><path d="M5 12h14M13 5l7 7-7 7"/></svg></span>
+            </div>
+          </article>
+
+          <article class="scope-card" data-reveal="up" data-tilt>
+            <div class="scope-media">
+              <img src="/assets/img/telescope-4.jpg" alt="Beginner refractor telescope" loading="lazy" decoding="async" />
+            </div>
+            <div class="scope-meta">
+              <span class="tag">Starter</span>
+              <h3>StarQuest 70</h3>
+              <p>First-light favourite. The scope behind a thousand first moons.</p>
+              <span class="arrow"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"><path d="M5 12h14M13 5l7 7-7 7"/></svg></span>
+            </div>
+          </article>
+
+          <article class="scope-card" data-reveal="up" data-tilt>
+            <div class="scope-media">
+              <img src="/assets/img/telescope-5.jpg" alt="Compact astronomy telescope" loading="lazy" decoding="async" />
+            </div>
+            <div class="scope-meta">
+              <span class="tag">Maksutov</span>
+              <h3>Mak-Cass 127</h3>
+              <p>Planetary precision in a compact tube. Pack it, travel anywhere.</p>
+              <span class="arrow"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"><path d="M5 12h14M13 5l7 7-7 7"/></svg></span>
+            </div>
+          </article>
+
+          <article class="scope-card" data-reveal="up" data-tilt>
+            <div class="scope-media">
+              <img src="/assets/img/telescope-2.jpg" alt="Observatory refractor" loading="lazy" decoding="async" />
+            </div>
+            <div class="scope-meta">
+              <span class="tag">Observatory</span>
+              <h3>Equinox 120 PRO</h3>
+              <p>The workhorse for clubs and campuses. Bullet-proof optics.</p>
+              <span class="arrow"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"><path d="M5 12h14M13 5l7 7-7 7"/></svg></span>
+            </div>
+          </article>
+
+          <article class="scope-card" data-reveal="up" data-tilt>
+            <div class="scope-media">
+              <img src="/assets/img/telescope-6.jpg" alt="Telescope for deep space" loading="lazy" decoding="async" />
+            </div>
+            <div class="scope-meta">
+              <span class="tag">Astrograph</span>
+              <h3>Quattro 200P</h3>
+              <p>Fast Newtonian for deep-sky imaging. f/4 of pure photon-collection.</p>
+              <span class="arrow"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"><path d="M5 12h14M13 5l7 7-7 7"/></svg></span>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <!-- ───────── CAPABILITIES / SUPPORT MATRIX ───────── -->
+      <section class="capabilities" id="capabilities">
+        <header class="section-head" data-reveal="up">
+          <span class="kicker">02 — How we help</span>
+          <h2>Six ways to reach the right human.</h2>
+          <p>Pick the lane that fits — every channel routes to a specialist, never a chatbot.</p>
+        </header>
+
+        <div class="cap-grid">
+          <a class="cap-card" href="#contact" data-reveal="up" data-tilt>
+            <div class="cap-icon"><i data-lucide="telescope"></i></div>
+            <h3>Choose a telescope</h3>
+            <p>Not sure what to buy? Our optics specialists shortlist within 24 hours.</p>
+            <span class="cap-link">Book a consult →</span>
+          </a>
+
+          <a class="cap-card" href="#contact" data-reveal="up" data-tilt>
+            <div class="cap-icon"><i data-lucide="wrench"></i></div>
+            <h3>Service & repair</h3>
+            <p>Cleaning, collimation, re-coating, electronics — in our Badlapur lab.</p>
+            <span class="cap-link">Open a ticket →</span>
+          </a>
+
+          <a class="cap-card" href="#contact" data-reveal="up" data-tilt>
+            <div class="cap-icon"><i data-lucide="graduation-cap"></i></div>
+            <h3>Schools & institutes</h3>
+            <p>Observatory build-outs, curriculum kits, teacher training programs.</p>
+            <span class="cap-link">Request proposal →</span>
+          </a>
+
+          <a class="cap-card" href="#contact" data-reveal="up" data-tilt>
+            <div class="cap-icon"><i data-lucide="camera"></i></div>
+            <h3>Astrophotography</h3>
+            <p>Mount tuning, autoguiders, narrowband filters — image like a pro.</p>
+            <span class="cap-link">Plan a setup →</span>
+          </a>
+
+          <a class="cap-card" href="#contact" data-reveal="up" data-tilt>
+            <div class="cap-icon"><i data-lucide="package"></i></div>
+            <h3>Bulk & dealer</h3>
+            <p>OEM, distributor pricing, observatory tenders — let's talk numbers.</p>
+            <span class="cap-link">Get a quote →</span>
+          </a>
+
+          <a class="cap-card" href="#contact" data-reveal="up" data-tilt>
+            <div class="cap-icon"><i data-lucide="sparkles"></i></div>
+            <h3>Just curious</h3>
+            <p>New to the night sky? Ask anything. We were beginners too.</p>
+            <span class="cap-link">Say hi →</span>
+          </a>
+        </div>
+      </section>
+
+      <!-- ───────── LOCATION / DETAILS ───────── -->
+      <section class="locate" id="locate">
+        <header class="section-head" data-reveal="up">
+          <span class="kicker">03 — Where we are</span>
+          <h2>Find us in <em>Badlapur</em>.</h2>
+          <p>Just outside Mumbai, surrounded by the kind of dark skies the city forgot.</p>
+        </header>
+
+        <div class="locate-grid">
+          <div class="locate-card" data-reveal="up">
+            <span class="dot dot-aurora"></span>
+            <h4>Visit the workshop</h4>
+            <p>
+              "Yamunabaug", Badlapur (W)<br />
+              Pin 421503, Dist. Thane<br />
+              Maharashtra, India
+            </p>
+            <a class="cap-link" href="https://www.google.com/maps/search/?api=1&query=Badlapur+W+Maharashtra+421503" target="_blank" rel="noopener">
+              Open in Maps →
+            </a>
+          </div>
+
+          <div class="locate-card" data-reveal="up">
+            <span class="dot dot-plasma"></span>
+            <h4>Call us</h4>
+            <p>
+              Sales: <a href="tel:+919876543210">+91 98765 43210</a><br />
+              Support: <a href="tel:+919876543211">+91 98765 43211</a><br />
+              Mon–Sat · 10:00–19:00 IST
+            </p>
+            <a class="cap-link" href="tel:+919876543210">Dial sales →</a>
+          </div>
+
+          <div class="locate-card" data-reveal="up">
+            <span class="dot dot-photon"></span>
+            <h4>Write to us</h4>
+            <p>
+              General: <a href="mailto:hello@skywatcher-india.com">hello@skywatcher-india.com</a><br />
+              Sales: <a href="mailto:sales@skywatcher-india.com">sales@skywatcher-india.com</a><br />
+              Support: <a href="mailto:support@skywatcher-india.com">support@skywatcher-india.com</a>
+            </p>
+            <a class="cap-link" href="mailto:hello@skywatcher-india.com">Compose →</a>
+          </div>
+
+          <div class="locate-card" data-reveal="up">
+            <span class="dot dot-aurora"></span>
+            <h4>Follow the sky</h4>
+            <p>
+              We share viewing tips, event alerts, and the occasional<br/>
+              first-light from our customers.
+            </p>
+            <div class="socials">
+              <a href="#" aria-label="Instagram"><i data-lucide="instagram"></i></a>
+              <a href="#" aria-label="YouTube"><i data-lucide="youtube"></i></a>
+              <a href="#" aria-label="X (Twitter)"><i data-lucide="twitter"></i></a>
+              <a href="#" aria-label="Facebook"><i data-lucide="facebook"></i></a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Decorative SVG sky map -->
+        <div class="sky-map" aria-hidden="true" data-reveal="fade"></div>
+      </section>
+
+      <!-- ───────── CONTACT FORM ───────── -->
+      <section class="contact" id="contact">
+        <div class="contact-inner">
+          <header class="section-head left" data-reveal="up">
+            <span class="kicker">04 — Send a signal</span>
+            <h2>Tell us what you're looking <em>up at</em>.</h2>
+            <p>The more we know, the better we can help. Pick a topic, jot a few lines, hit send. We reply within one working day.</p>
+          </header>
+
+          <form class="form" id="contactForm" novalidate data-reveal="up">
+            <fieldset class="topics" aria-label="Topic">
+              <legend>What's this about?</legend>
+              <label><input type="radio" name="topic" value="buy" checked /><span>Choosing a telescope</span></label>
+              <label><input type="radio" name="topic" value="service" /><span>Service & repair</span></label>
+              <label><input type="radio" name="topic" value="institute" /><span>School / Institute</span></label>
+              <label><input type="radio" name="topic" value="astrophoto" /><span>Astrophotography</span></label>
+              <label><input type="radio" name="topic" value="bulk" /><span>Bulk / Dealer</span></label>
+              <label><input type="radio" name="topic" value="other" /><span>Something else</span></label>
+            </fieldset>
+
+            <div class="field-row">
+              <div class="field">
+                <label for="name">Your name</label>
+                <input id="name" name="name" type="text" autocomplete="name" required placeholder="Ada Lovelace" />
+                <span class="field-glow"></span>
+              </div>
+              <div class="field">
+                <label for="email">Email</label>
+                <input id="email" name="email" type="email" autocomplete="email" required placeholder="you@galaxy.io" />
+                <span class="field-glow"></span>
+              </div>
+            </div>
+
+            <div class="field-row">
+              <div class="field">
+                <label for="phone">Phone <span class="muted">(optional)</span></label>
+                <input id="phone" name="phone" type="tel" autocomplete="tel" placeholder="+91 ·····" />
+                <span class="field-glow"></span>
+              </div>
+              <div class="field">
+                <label for="city">City</label>
+                <input id="city" name="city" type="text" autocomplete="address-level2" placeholder="Mumbai" />
+                <span class="field-glow"></span>
+              </div>
+            </div>
+
+            <div class="field">
+              <label for="message">Your message</label>
+              <textarea id="message" name="message" rows="5" required placeholder="I'm hoping to image the Andromeda galaxy from a Bortle 5 site …"></textarea>
+              <span class="field-glow"></span>
+              <span class="charcount" id="charcount">0 / 800</span>
+            </div>
+
+            <div class="form-actions">
+              <button class="cta cta-primary submit" type="submit" data-magnetic>
+                <span class="btn-label">Send signal</span>
+                <span class="btn-arrow">
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M22 2 11 13"/><path d="m22 2-7 20-4-9-9-4 20-7Z"/></svg>
+                </span>
+                <span class="btn-shine"></span>
+              </button>
+              <p class="form-note">By sending you agree to our friendly <a href="#">privacy policy</a>. We don't spam — we observe.</p>
+            </div>
+
+            <output class="form-status" id="formStatus" aria-live="polite"></output>
+          </form>
+        </div>
+      </section>
+
+      <!-- ───────── FOOTER ───────── -->
+      <footer class="footer">
+        <div class="footer-grid">
+          <div class="footer-brand">
+            <span class="brand-name">Skywatcher<span class="brand-dot">·</span><em>India</em></span>
+            <p>India's home for serious astronomy gear since 2003. Distributors of Sky-Watcher, Takahashi, TeleVue, SBIG, QHYCCD and more.</p>
+          </div>
+          <div>
+            <h5>Browse</h5>
+            <a href="#">Telescopes</a>
+            <a href="#">Mounts & Tripods</a>
+            <a href="#">Eyepieces</a>
+            <a href="#">Imaging cameras</a>
+            <a href="#">Observatory domes</a>
+          </div>
+          <div>
+            <h5>Knowledge</h5>
+            <a href="#">How-to guides</a>
+            <a href="#">Troubleshooting</a>
+            <a href="#">FAQ</a>
+            <a href="#">Telescope glossary</a>
+            <a href="#">Events calendar</a>
+          </div>
+          <div>
+            <h5>Company</h5>
+            <a href="#">About</a>
+            <a href="#">Showroom</a>
+            <a href="#">Press</a>
+            <a href="#">Careers</a>
+            <a href="#contact">Contact</a>
+          </div>
+        </div>
+        <div class="footer-bottom">
+          <span>© <span id="year"></span> Skywatcher India · C-Sky. All rights reserved.</span>
+          <span class="mono">made with photons in mumbai · 19.0°N 73.2°E</span>
+        </div>
+      </footer>
+    </main>
+
+    <script type="module" src="/assets/js/main.js"></script>
+  </body>
+</html>

@@ -1,0 +1,21 @@
+{
+  "name": "skywatcher-india-contact",
+  "version": "1.0.0",
+  "description": "A modern, immersive redesign of the Skywatcher India contact page — static site, deploy-ready for Vercel / Cloudflare Pages / Netlify.",
+  "type": "module",
+  "private": true,
+  "scripts": {
+    "dev": "npx serve . -l 3000",
+    "build": "echo 'Static site — no build step needed.'",
+    "start": "npx serve . -l 3000"
+  },
+  "keywords": [
+    "astronomy",
+    "telescope",
+    "skywatcher",
+    "webgpu",
+    "hono",
+    "vercel"
+  ],
+  "license": "MIT"
+}
